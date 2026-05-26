@@ -1,0 +1,7 @@
+cmake-build-debug/
+cmake-build-release/
+.idea/
+*.exe
+*.o
+*.a
+masini.csv
